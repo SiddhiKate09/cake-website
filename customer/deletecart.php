@@ -1,0 +1,5 @@
+<?php
+$conn=new mysqli("localhost","root","","acme24_sep",3306);
+//include "../shared/connection.php";
+mysqli_query($conn,"delete from cart where cartid=$_GET[cartid]");
+header("location:viewcart.php");
