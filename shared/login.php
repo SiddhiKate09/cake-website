@@ -1,5 +1,3 @@
-
-
 <?php
 session_start();
 $_SESSION['login_status']=false;
@@ -50,6 +48,7 @@ $dbrow=mysqli_fetch_assoc($sql_result);
 $_SESSION['usertype']=$dbrow['usertype'];
 $_SESSION['userid']=$dbrow['userid'];
 if($dbrow['usertype']=='Vendor'){
+    //header("location:/sep_project/vendor/vhomepage.php");
     header("location:/sep_project/vendor/vhomepage.php");
 }else if($dbrow['usertype']=='Customer'){
     header("location:/sep_project/customer/chomepage.php");
